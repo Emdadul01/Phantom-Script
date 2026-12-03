@@ -1,0 +1,207 @@
+{
+  "title": "Phantom Command Guide",
+  "version": 1,
+  "sections": [
+    {
+      "icon": "🚀",
+      "title": "Getting started",
+      "tips": [
+        {
+          "text": "Open the command bar from Settings → Open Command Bar, or switch on the round >_ button in Settings → Show Command Button. Type a command and press Enter.",
+          "ex": [
+            "fly"
+          ]
+        },
+        {
+          "text": "Prefixes are optional. All three of these do the same thing.",
+          "ex": [
+            "fly",
+            ";fly",
+            "/fly"
+          ]
+        },
+        {
+          "text": "Type part of a name to see everything that matches. Tap a row to fill it in, or tap ▶ on a row to run it straight away.",
+          "ex": [
+            "speed",
+            "esp",
+            "tp"
+          ]
+        }
+      ]
+    },
+    {
+      "icon": "🔘",
+      "title": "Turn features on and off",
+      "tips": [
+        {
+          "text": "A toggle command flips the feature. Add on or off to be exact, or put un in front to switch it off.",
+          "ex": [
+            "fly",
+            "fly on",
+            "fly off",
+            "unfly",
+            "noclip"
+          ]
+        }
+      ]
+    },
+    {
+      "icon": "🎚️",
+      "title": "Change numbers (sliders)",
+      "tips": [
+        {
+          "text": "Type the value after the command. A toggle with a slider turns on and sets the value in one go, and the slider on the main menu moves too.",
+          "ex": [
+            "fly 80",
+            "speed 100",
+            "fov 90"
+          ]
+        },
+        {
+          "text": "Relative and special values work as well: +10, -5, x2, a percentage, max, min, half or default.",
+          "ex": [
+            "fly +10",
+            "speed x2",
+            "fov max",
+            "fly 50%",
+            "fly default"
+          ]
+        }
+      ]
+    },
+    {
+      "icon": "🧑",
+      "title": "Commands with a player",
+      "tips": [
+        {
+          "text": "Type any part of a name or display name. You can also use random, nearest or me.",
+          "ex": [
+            "tp john",
+            "follow nearest",
+            "spectate random",
+            "tp 100 10 200"
+          ]
+        }
+      ]
+    },
+    {
+      "icon": "⛓️",
+      "title": "Run several commands at once",
+      "tips": [
+        {
+          "text": "Join commands with + (or &&). Every command runs one after another, in order.",
+          "ex": [
+            "fly 10 + noclip",
+            "fly 80 + noclip + esp",
+            "speed 60 + jump 120"
+          ]
+        }
+      ]
+    },
+    {
+      "icon": "⏱️",
+      "title": "Delay chains (wait)",
+      "tips": [
+        {
+          "text": "Put wait <seconds> between commands to pause. The chain keeps running in the background. Type stopchain to cancel it.",
+          "ex": [
+            "fly 80 + wait 5 + fly off",
+            "noclip + wait 10 + unnoclip",
+            "esp + wait 30 + unesp",
+            "stopchain"
+          ]
+        }
+      ]
+    },
+    {
+      "icon": "🏷️",
+      "title": "Your own commands (alias)",
+      "tips": [
+        {
+          "text": "alias name = commands makes a new command from a chain. Use $1, $2 or $* where you want the arguments to go.",
+          "ex": [
+            "alias gm = god + noclip",
+            "alias go = fly $1 + noclip",
+            "go 60"
+          ]
+        },
+        {
+          "text": "See your aliases or delete one. Aliases are saved, and built-in commands can't be replaced.",
+          "ex": [
+            "aliases",
+            "unalias gm"
+          ]
+        }
+      ]
+    },
+    {
+      "icon": "🔘",
+      "title": "Buttons on your screen (HUD)",
+      "tips": [
+        {
+          "text": "hudbtn puts a command, or a whole chain, on its own round button. Tap the button to run it. The label is made for you, or write your own before the = sign.",
+          "ex": [
+            "hudbtn fly 80 + noclip",
+            "hudbtn pvp = god + esp + noclip"
+          ]
+        },
+        {
+          "text": "Drag a button to move it. Open Settings → HUD Layout Editor (or type hud) to resize and fade every button, including your own. You can have up to 12.",
+          "ex": [
+            "hud",
+            "hudbtns",
+            "hudbtn remove pvp",
+            "hudbtn clear"
+          ]
+        }
+      ]
+    },
+    {
+      "icon": "💾",
+      "title": "Presets",
+      "tips": [
+        {
+          "text": "Save everything that is ON, plus your changed slider values, and bring it back with one command.",
+          "ex": [
+            "preset save pvp",
+            "preset load pvp",
+            "preset",
+            "preset delete pvp"
+          ]
+        }
+      ]
+    },
+    {
+      "icon": "🧰",
+      "title": "Handy extras",
+      "tips": [
+        {
+          "text": "alloff switches every active feature off in one go. active lists what is on right now. !! repeats your last command.",
+          "ex": [
+            "alloff",
+            "active",
+            "!!"
+          ]
+        },
+        {
+          "text": "Filter the list by tab with a slash, or use the tab chips under the text box.",
+          "ex": [
+            "/esp",
+            "/move fly",
+            "/optimize"
+          ]
+        }
+      ]
+    },
+    {
+      "icon": "💡",
+      "title": "Good to know",
+      "tips": [
+        {
+          "text": "If you mistype a command it is never guessed. You get a 'Did you mean' hint instead, so nothing runs by accident. Commands only change things on your own client."
+        }
+      ]
+    }
+  ]
+}

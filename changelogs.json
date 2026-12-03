@@ -17,7 +17,23 @@
         },
         {
           "icon": "🧠",
-          "text": "Smart commands — chain with + (\"fly 80 + noclip + esp\"), relative values (\"fly +10\", \"speed x2\", \"fov max\", \"fly default\"), \"alloff\" panic switch, \"active\" list, \"!!\" to repeat, and \"preset save pvp\" / \"preset load pvp\" to store your whole setup"
+          "text": "Smart commands — chain with + (\"fly 80 + noclip + esp\"), relative values (\"fly +10\", \"speed x2\", \"fov max\"), \"alloff\" panic switch, \"active\" list, \"!!\" to repeat, and \"preset save pvp\" / \"preset load pvp\" to store your whole setup"
+        },
+        {
+          "icon": "⏱️",
+          "text": "Delay chains — add wait between commands: \"fly 80 + wait 5 + fly off\". Runs in the background, \"stopchain\" cancels it"
+        },
+        {
+          "icon": "🏷️",
+          "text": "Aliases — make your own commands: \"alias gm = god + noclip\", then just type \"gm\". Supports $1 arguments, \"aliases\" lists them, \"unalias gm\" deletes"
+        },
+        {
+          "icon": "🔘",
+          "text": "Custom HUD buttons — \"hudbtn fly 80 + noclip\" puts any command or chain on a round on-screen button. Drag it, or resize and fade it in the HUD Layout Editor"
+        },
+        {
+          "icon": "❓",
+          "text": "Command guide — tap the ? button in the command bar for short how-to tips with tap-to-try examples (loaded from GitHub only when you open it)"
         },
         {
           "icon": "🎛️",
