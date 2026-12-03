@@ -1,19 +1,41 @@
 {
   "title": "Phantom Command Guide",
-  "version": 1,
+  "version": 2,
   "sections": [
     {
       "icon": "🚀",
-      "title": "Getting started",
+      "title": "Start here",
       "tips": [
         {
-          "text": "Open the command bar from Settings → Open Command Bar, or switch on the round >_ button in Settings → Show Command Button. Type a command and press Enter.",
+          "title": "What is the command bar?",
+          "text": "It lets you control every Phantom feature by typing, instead of tapping through the menu tabs. Anything you can switch on, change or press in the menu is also a command.",
           "ex": [
-            "fly"
+            "fly",
+            "speed 80",
+            "esp"
           ]
         },
         {
-          "text": "Prefixes are optional. All three of these do the same thing.",
+          "title": "How to open it",
+          "text": "Settings → Open Command Bar.\nOr switch on Settings → Show Command Button to get a round >_ button on your screen (it is off by default). Tap that button to open and close the bar. You can drag it anywhere."
+        },
+        {
+          "title": "How to run a command",
+          "text": "Type it, then press Enter on the keyboard.\nTap a row in the list to copy its name into the box, so you can add a number, a player or on/off.\nTap ▶ on a row to run it straight away (only shown for commands that need nothing else)."
+        },
+        {
+          "title": "The live list",
+          "text": "While you type, the list shows every command that matches. For example fly shows everything with fly in its name, nickname, description or keywords. Small typos are forgiven in the list.\nThe chips (ALL, MOVE, ESP …) filter by menu tab. Tap 'Show more' at the bottom to see more rows."
+        }
+      ]
+    },
+    {
+      "icon": "✍️",
+      "title": "How to write commands",
+      "tips": [
+        {
+          "title": "The prefix is optional",
+          "text": "These three are exactly the same:",
           "ex": [
             "fly",
             ";fly",
@@ -21,11 +43,23 @@
           ]
         },
         {
-          "text": "Type part of a name to see everything that matches. Tap a row to fill it in, or tap ▶ on a row to run it straight away.",
+          "title": "Capitals and spaces don't matter",
+          "text": "Fly, FLY and fly are the same. Long names can be typed with or without spaces.",
           "ex": [
-            "speed",
-            "esp",
-            "tp"
+            "Fly",
+            "enable fly",
+            "enablefly"
+          ]
+        },
+        {
+          "title": "Everything after the name is an argument",
+          "text": "An argument can be on or off, a number, a player name or some text. Different commands accept different things. The row in the list always shows what the command accepts, for example  ;fly [on|off] [1-50]."
+        },
+        {
+          "title": "Mistakes never run something else",
+          "text": "If you mistype a command you only get a 'Did you mean …' hint and a list of close matches, so nothing runs by accident.\nA short beginning of a name runs only when exactly ONE command starts with it. 'noc' does nothing because noclip and nocastshadows both start with it, but 'noclip' works.",
+          "ex": [
+            "noclip"
           ]
         }
       ]
@@ -35,13 +69,21 @@
       "title": "Turn features on and off",
       "tips": [
         {
-          "text": "A toggle command flips the feature. Add on or off to be exact, or put un in front to switch it off.",
+          "text": "A toggle command flips the feature: if it was off it turns on, if it was on it turns off. Add on or off to be exact. Put un in front to switch it off. Rows show an ON / OFF badge so you can see the current state.",
           "ex": [
             "fly",
             "fly on",
             "fly off",
             "unfly",
-            "noclip"
+            "noclip",
+            "unnoclip"
+          ]
+        },
+        {
+          "text": "For on and off you can also write true, false, 1, 0, enable or disable.",
+          "ex": [
+            "esp 1",
+            "esp 0"
           ]
         }
       ]
@@ -51,20 +93,30 @@
       "title": "Change numbers (sliders)",
       "tips": [
         {
-          "text": "Type the value after the command. A toggle with a slider turns on and sets the value in one go, and the slider on the main menu moves too.",
+          "title": "Set a value",
+          "text": "Write the number after the command. A feature that has a slider (like fly) turns ON and sets the value in one go. The slider on the main menu moves to the new value as well.",
           "ex": [
             "fly 80",
             "speed 100",
-            "fov 90"
+            "fov 90",
+            "flyspeed 25"
           ]
         },
         {
-          "text": "Relative and special values work as well: +10, -5, x2, a percentage, max, min, half or default.",
+          "title": "Stays inside the limits",
+          "text": "Values are kept between the slider's minimum and maximum automatically. For example fly 500 becomes the highest fly speed. If you forget the number you are told the allowed range."
+        },
+        {
+          "title": "Relative and special values",
+          "text": "+10 adds, -5 subtracts, x2 multiplies, 50% means half way along the slider, max / min / half jump to the end or the middle, default goes back to the original value.",
           "ex": [
             "fly +10",
+            "fly -5",
             "speed x2",
-            "fov max",
             "fly 50%",
+            "fov max",
+            "fov min",
+            "fov half",
             "fly default"
           ]
         }
@@ -72,30 +124,91 @@
     },
     {
       "icon": "🧑",
-      "title": "Commands with a player",
+      "title": "Commands that use a player",
       "tips": [
         {
-          "text": "Type any part of a name or display name. You can also use random, nearest or me.",
+          "title": "Type part of the name",
+          "text": "Any part of the username or display name works. The match is chosen like this: exact name first, then names that start with it, then names that contain it. The player must be in your server.",
           "ex": [
             "tp john",
+            "follow alice",
+            "spectate bob",
+            "bring john"
+          ]
+        },
+        {
+          "title": "Special names",
+          "text": "random picks a random other player, nearest picks the closest one, me means yourself.",
+          "ex": [
+            "tp random",
             "follow nearest",
-            "spectate random",
-            "tp 100 10 200"
+            "spectate nearest"
+          ]
+        },
+        {
+          "title": "The choice is remembered",
+          "text": "The player you used stays selected, exactly like picking them in the menu, so the menu shows the same name. Switching a command off needs no name.",
+          "ex": [
+            "follow john",
+            "unfollow"
+          ]
+        },
+        {
+          "title": "Teleport to coordinates",
+          "text": "tp with three numbers goes to that spot instead of a player.",
+          "ex": [
+            "tp 100 10 200",
+            "coords 100 10 200"
+          ]
+        },
+        {
+          "title": "Two kinds of fling",
+          "text": "fling is the on/off spin. Give it a name and it flings that player instead.",
+          "ex": [
+            "fling",
+            "fling john",
+            "flingplayer john",
+            "flingall"
           ]
         }
       ]
     },
     {
-      "icon": "⛓️",
-      "title": "Run several commands at once",
+      "icon": "✏️",
+      "title": "Commands that take text",
       "tips": [
         {
-          "text": "Join commands with + (or &&). Every command runs one after another, in order.",
+          "text": "Some commands read the rest of the line as text. It goes into the same text box you would use in the menu and the button is pressed for you.",
+          "ex": [
+            "savepos home",
+            "join <job id>",
+            "notify Hello everyone",
+            "spam hello",
+            "anim 616010382",
+            "namespoof Roblox",
+            "fakesys Server restarting",
+            "feedback add more themes"
+          ]
+        },
+        {
+          "text": "Without any text the command uses whatever is already typed in its menu box, or tells you how to use it."
+        }
+      ]
+    },
+    {
+      "icon": "⛓️",
+      "title": "Run several commands at once (chains)",
+      "tips": [
+        {
+          "text": "Join commands with + (you can also use && or &). They run left to right, one after another, instantly. If one of them is wrong you see which one, and the others still run.",
           "ex": [
             "fly 10 + noclip",
             "fly 80 + noclip + esp",
-            "speed 60 + jump 120"
+            "speed 60 + jump 120 + infjump"
           ]
+        },
+        {
+          "text": "A chain can have up to 30 steps. Chains work inside aliases and on HUD buttons too."
         }
       ]
     },
@@ -104,11 +217,25 @@
       "title": "Delay chains (wait)",
       "tips": [
         {
-          "text": "Put wait <seconds> between commands to pause. The chain keeps running in the background. Type stopchain to cancel it.",
+          "title": "Pause between steps",
+          "text": "Put wait <seconds> between commands. The chain keeps running in the background, so you can keep playing. wait understands decimals and an s at the end (wait 0.5 or wait 5s) and can be at most 600 seconds (10 minutes) per step.",
           "ex": [
             "fly 80 + wait 5 + fly off",
             "noclip + wait 10 + unnoclip",
-            "esp + wait 30 + unesp",
+            "esp + wait 30 + unesp"
+          ]
+        },
+        {
+          "title": "Your own long chain",
+          "text": "fly 20 → fly ON with speed 20.\nwait 120 → wait two minutes.\nflyspeed 4 → set the fly speed to 4.\nfly off → switch fly off.",
+          "ex": [
+            "fly 20 + wait 120 + flyspeed 4 + fly off"
+          ]
+        },
+        {
+          "title": "Cancel",
+          "text": "stopchain cancels every chain that is still waiting. Starting a new waiting chain does not cancel the old one.",
+          "ex": [
             "stopchain"
           ]
         }
@@ -119,50 +246,78 @@
       "title": "Your own commands (alias)",
       "tips": [
         {
-          "text": "alias name = commands makes a new command from a chain. Use $1, $2 or $* where you want the arguments to go.",
+          "title": "Create",
+          "text": "alias <name> = <commands>. The name is one word (letters, numbers, _ ), up to 20 characters. After that you just type the name. Built-in command names can't be reused. Aliases are saved, up to 30. Use the same name again to change one.",
           "ex": [
             "alias gm = god + noclip",
-            "alias go = fly $1 + noclip",
-            "go 60"
+            "gm"
           ]
         },
         {
-          "text": "See your aliases or delete one. Aliases are saved, and built-in commands can't be replaced.",
+          "title": "Arguments",
+          "text": "Write $1, $2 … where the first, second … word you type should go, or $* for all of them. Without any $ whatever you type is added to the end.",
+          "ex": [
+            "alias go = fly $1 + noclip",
+            "go 60",
+            "alias f = fly",
+            "f 40"
+          ]
+        },
+        {
+          "title": "List and delete",
+          "text": "aliases shows all of yours. unalias removes one. An alias can use waits and other aliases.",
           "ex": [
             "aliases",
-            "unalias gm"
+            "unalias gm",
+            "alias reset = alloff + wait 2 + noclip"
           ]
         }
       ]
     },
     {
       "icon": "🔘",
-      "title": "Buttons on your screen (HUD)",
+      "title": "Buttons on your screen (HUD buttons)",
       "tips": [
         {
-          "text": "hudbtn puts a command, or a whole chain, on its own round button. Tap the button to run it. The label is made for you, or write your own before the = sign.",
+          "title": "Make a button",
+          "text": "hudbtn <label> = <commands>\nThe label is the text on the button. Write it BEFORE the = sign. After the = sign goes the command or chain the button should run when you tap it.",
           "ex": [
-            "hudbtn fly 80 + noclip",
+            "hudbtn Fly_20 = fly 20 + wait 120 + flyspeed 4 + fly off",
             "hudbtn pvp = god + esp + noclip"
           ]
         },
         {
-          "text": "Drag a button to move it. Open Settings → HUD Layout Editor (or type hud) to resize and fade every button, including your own. You can have up to 12.",
+          "title": "Label rules",
+          "text": "One word, no spaces, up to 8 characters (letters, numbers and _ are fine). Longer labels are shortened. The text shrinks to fit the button.\nForgot the = sign? If the first word is not a command and the rest is valid, the first word becomes the label.\nWithout a label the button is named after the first command (FLY, or FLY+ for a chain).",
           "ex": [
-            "hud",
+            "hudbtn Fly_20 fly 20 + wait 120 + fly off",
+            "hudbtn fly 80 + noclip"
+          ]
+        },
+        {
+          "title": "Change or delete",
+          "text": "Use the same label again to change what a button does. hudbtns lists them, hudbtn remove deletes one, hudbtn clear deletes all. You can have up to 12.",
+          "ex": [
             "hudbtns",
             "hudbtn remove pvp",
             "hudbtn clear"
+          ]
+        },
+        {
+          "title": "Move, resize, fade",
+          "text": "Drag a button to move it. For size and see-through use Settings → HUD Layout Editor (or type hud): tap a button, then use the Size and Fade + / − buttons and press Done. Your buttons are saved and come back next time.",
+          "ex": [
+            "hud"
           ]
         }
       ]
     },
     {
       "icon": "💾",
-      "title": "Presets",
+      "title": "Presets (save your whole setup)",
       "tips": [
         {
-          "text": "Save everything that is ON, plus your changed slider values, and bring it back with one command.",
+          "text": "A preset remembers everything that is ON plus every slider you changed. Loading it switches everything else off and brings that setup back. Menu and HUD settings are not touched.",
           "ex": [
             "preset save pvp",
             "preset load pvp",
@@ -174,32 +329,169 @@
     },
     {
       "icon": "🧰",
-      "title": "Handy extras",
+      "title": "Handy tools",
       "tips": [
         {
-          "text": "alloff switches every active feature off in one go. active lists what is on right now. !! repeats your last command.",
+          "text": "alloff (or panic) switches every active feature off at once. active lists what is ON right now. !! (or again) repeats your last command. cmds opens this bar.",
           "ex": [
             "alloff",
+            "panic",
             "active",
             "!!"
           ]
         },
         {
-          "text": "Filter the list by tab with a slash, or use the tab chips under the text box.",
+          "text": "showcmdbutton shows or hides the round >_ button.",
           "ex": [
-            "/esp",
-            "/move fly",
-            "/optimize"
+            "showcmdbutton"
           ]
         }
       ]
     },
     {
-      "icon": "💡",
-      "title": "Good to know",
+      "icon": "📚",
+      "title": "All commands by tab",
       "tips": [
         {
-          "text": "If you mistype a command it is never guessed. You get a 'Did you mean' hint instead, so nothing runs by accident. Commands only change things on your own client."
+          "title": "🏃 MOVE   (type  /move  to list only this tab)",
+          "text": "Switch on/off:\nfly [number], flybutton, vfly [number], vflybutton, dashbutton, speed [number], jump [number], gravity [number], ladder [number], vspeed [number], noclip, noclipbutton, sitbutton, infjump, freeze, freezebutton, ragdoll, skywalk, record, sprint\n\nNeed a number:\nflyspeed <number>, vflyspeed <number>, dashpower <number>, speedvalue <number>, swimspeed <number>, jumpvalue <number>, gravityvalue <number>, ladderspeed <number>, vspeedmult <number>\n\nPress once:\ndash, moon, resetgravity, replay, stopreplay, clearrec, coords <text>, copypos, jumppad, spawn",
+          "ex": [
+            "/move"
+          ]
+        },
+        {
+          "title": "⚔️ PVP   (type  /pvp  to list only this tab)",
+          "text": "Switch on/off:\nheal, god, fling, silentfling, loopkill2 <player>, killaura [number], loopkill <player>, autoclick, hitbox [number], showhitbox, desync, aimlock <player>, freezeall\n\nNeed a number:\nkarange <number>, reach <number>, hitboxsize <number>, hitboxtrans <number>\n\nPress once:\nkillnpcs, flingplayer <player>, flingall, fling2 <player>, flingall2, behind <player>",
+          "ex": [
+            "/pvp"
+          ]
+        },
+        {
+          "title": "👁️ ESP   (type  /esp  to list only this tab)",
+          "text": "Switch on/off:\nesp, boxes, wallhack, skeleton, healthbar, espnames, distance, healthtext, esptool, highlights, teamcheck, itemesp\n\nNeed a number:\nespr <number>, espg <number>, espb <number>",
+          "ex": [
+            "/esp"
+          ]
+        },
+        {
+          "title": "🎨 VISUAL   (type  /visual  to list only this tab)",
+          "text": "Switch on/off:\nflashlight, disco, hideacc, xray, daynight, nofog, fullbright, invisible, customzoom [number], camnoclip, invwalls, rainbow, headless, damageind, ping, fpscounter, crosshair, trail, glow, namespoof <text>, camshake, firstperson, spincam, radar, playerlist\n\nNeed a number:\nfov <number>, zoom <number>, time <number>, darkness <number>, bodyr <number>, bodyg <number>, bodyb <number>\n\nPress once:\nunlimitedzoom, applyshader, resetshader, cleareffects, applycolor, resetcolor, anim <text>, stopanim",
+          "ex": [
+            "/visual"
+          ]
+        },
+        {
+          "title": "🧑 PLAYER   (type  /player  to list only this tab)",
+          "text": "Switch on/off:\nmimic <player>, spectate <player>, follow <player>, orbit <player>, spam <text>, chatlog\n\nPress once:\ncopyoutfit <player>, resetoutfit, tp <player>, bring <player>, profile <player>, playerinfo <player>, fakesys <text>",
+          "ex": [
+            "/player"
+          ]
+        },
+        {
+          "title": "📍 POSITION   (type  /position  to list only this tab)",
+          "text": "Press once:\nsavepos <text>, tppos, tweenpos, walkpos, delpos",
+          "ex": [
+            "/position"
+          ]
+        },
+        {
+          "title": "🌐 SERVER   (type  /server  to list only this tab)",
+          "text": "Press once:\nrejoin, hop, hopping, hophigh, hoprandom, hopold, gamelink, jobid, join <text>",
+          "ex": [
+            "/server"
+          ]
+        },
+        {
+          "title": "💤 AFK   (type  /afk  to list only this tab)",
+          "text": "Switch on/off:\nafk, autoreconnect, antikick, spinbot, autojump, bhop, autowalk, autorejoin, wander\n\nPress once:\nantiafk",
+          "ex": [
+            "/afk"
+          ]
+        },
+        {
+          "title": "🧰 UTILITY   (type  /utility  to list only this tab)",
+          "text": "Switch on/off:\nautoleave [number], antifling, antitp, antiragdoll, antistun, instantinteract, antivoid, nosit, magnet [number], autocollect, nopause\n\nNeed a number:\nautoleavehp <number>, magnetrange <number>\n\nPress once:\nbtools, deletetool, tptool, jerktool",
+          "ex": [
+            "/utility"
+          ]
+        },
+        {
+          "title": "⚡ OPTIMIZE   (type  /optimize  to list only this tab)",
+          "text": "Switch on/off:\npotato, noanim, noshadows, novfx, nocastshadows, nosky, potatowater, norender, mute, lod\n\nNeed a number:\nvolume <number>, fps <number>\n\nPress once:\nblockmesh, delfar, lowgfx, clearitems, npcacc, simplify, nodecals",
+          "ex": [
+            "/optimize"
+          ]
+        },
+        {
+          "title": "🏷️ TAGS   (type  /tags  to list only this tab)",
+          "text": "Switch on/off:\nglobalchat, mytag, showtags",
+          "ex": [
+            "/tags"
+          ]
+        },
+        {
+          "title": "⚙️ SETTING   (type  /setting  to list only this tab)",
+          "text": "Switch on/off:\nlockgui, rainbowui\n\nPress once:\nfeedback <text>, notify <text>, reload, unload, resetconfig, keybind, cmds, hud, showcmdbutton",
+          "ex": [
+            "/setting"
+          ]
+        },
+        {
+          "title": "ℹ️ INFO   (type  /info  to list only this tab)",
+          "text": "Press once:\nreportcrash, clearcrash",
+          "ex": [
+            "/info"
+          ]
+        },
+        {
+          "title": "🏠 HOME   (type  /home  to list only this tab)",
+          "text": "Press once:\ndiscord",
+          "ex": [
+            "/home"
+          ]
+        }
+      ]
+    },
+    {
+      "icon": "🛟",
+      "title": "Problems and fixes",
+      "tips": [
+        {
+          "title": "'Unknown command'",
+          "text": "Type just the first letters and look at the list. Tap a row to copy the exact name. Commands are named after the feature, for example flyspeed, vflyspeed, killaura."
+        },
+        {
+          "title": "'Player not found'",
+          "text": "Check the spelling and make sure the player is in your server. Try a shorter part of the name, or use nearest / random."
+        },
+        {
+          "title": "The menu slider did not move",
+          "text": "The feature itself still changed. Switch to another tab and back, or reopen the menu, and the slider will show the new value. If it never updates please report it with the skin name."
+        },
+        {
+          "title": "A chain stopped early",
+          "text": "A wait step can be cancelled by stopchain, and a wrong command is reported but does not stop the rest."
+        },
+        {
+          "title": "The bar feels slow",
+          "text": "The list only builds 12 rows at a time, so it is light. If your device is very weak close the bar when you don't need it, or switch off Settings → Show Command Button."
+        },
+        {
+          "title": "Start again",
+          "text": "hudbtn clear removes all HUD buttons, unalias removes an alias, alloff switches everything off.",
+          "ex": [
+            "hudbtn clear",
+            "alloff"
+          ]
+        }
+      ]
+    },
+    {
+      "icon": "📏",
+      "title": "Limits",
+      "tips": [
+        {
+          "text": "Up to 12 HUD buttons, 30 aliases, 30 steps per chain, 600 seconds per wait, 8 characters per HUD label, 30 remembered commands for !!."
         }
       ]
     }

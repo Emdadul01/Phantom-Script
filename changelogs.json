@@ -29,11 +29,11 @@
         },
         {
           "icon": "🔘",
-          "text": "Custom HUD buttons — \"hudbtn fly 80 + noclip\" puts any command or chain on a round on-screen button. Drag it, or resize and fade it in the HUD Layout Editor"
+          "text": "Custom HUD buttons — \"hudbtn Fly_20 = fly 20 + wait 120 + fly off\" puts any command or chain on a round on-screen button (label before the = sign). Drag it, or resize and fade it in the HUD Layout Editor"
         },
         {
           "icon": "❓",
-          "text": "Command guide — tap the ? button in the command bar for short how-to tips with tap-to-try examples (loaded from GitHub only when you open it)"
+          "text": "Command guide — tap the ? button in the command bar for a full how-to with tap-to-try examples and the list of every command (loaded from GitHub only when you open it)"
         },
         {
           "icon": "🎛️",
