@@ -29,6 +29,15 @@
           "text": "Type it, then press Enter on the keyboard.\nTap a row in the list to copy its name into the box, so you can add a number, a player or on/off.\nTap ▶ on a row to run it straight away (only shown for commands that need nothing else)."
         },
         {
+          "title": "Run it from the Roblox chat",
+          "text": "Type the command in the normal chat with / or ; in front. It runs for you and everyone still sees the message. Only YOUR messages count, nobody else can run commands on you by typing them. Normal chat and Roblox's own commands (/e, /w ...) are never touched. Turn it off in Settings → Chat Commands.",
+          "ex": [
+            "/fly 5",
+            ";noclip",
+            "/fly 80 + noclip"
+          ]
+        },
+        {
           "title": "The live list",
           "text": "While you type, the list shows every command that matches. For example fly shows everything with fly in its name, nickname, description or keywords. Small typos are forgiven in the list.\nThe chips (ALL, MOVE, ESP …) filter by menu tab. Tap 'Show more' at the bottom to see more rows."
         }

@@ -9,71 +9,55 @@
       "changes": [
         {
           "icon": "⌨️",
-          "text": "Command Bar — type any command: \"fly 80\", \"tp john\", \"noclip\", \"unfly\", \"esp\". Works with /, ; or no prefix. Open it from Settings → Open Command Bar, or switch on the round >_ button in Settings → Show Command Button (off by default). On PC just press ; (change it with \"hotkey F2\")"
+          "text": "Command Bar — type \"fly 80\", \"tp john\", \"noclip\". Open from Settings, or press ; on PC"
+        },
+        {
+          "icon": "💬",
+          "text": "Chat Commands — type /fly 5 in chat: it runs for you, only your messages count"
         },
         {
           "icon": "📜",
-          "text": "Every feature is a command (200+) — the list shows each command, its usage and an example. Type part of a name (like \"fly\") to see everything that matches, or tap a tab chip to filter"
+          "text": "200+ commands — every feature is a command. Tap ? in the bar for the guide"
         },
         {
           "icon": "🧠",
-          "text": "Smart commands — chain with + (\"fly 80 + noclip + esp\"), relative values (\"fly +10\", \"speed x2\", \"fov max\"), \"alloff\" panic switch, \"active\" list, \"!!\" to repeat, and \"preset save pvp\" / \"preset load pvp\" to store your whole setup"
+          "text": "Smart commands — chain with + (\"fly 80 + noclip\"), \"fly +10\", \"alloff\", \"preset save pvp\""
         },
         {
           "icon": "⏱️",
-          "text": "Delay chains — add wait between commands: \"fly 80 + wait 5 + fly off\". Runs in the background, \"stopchain\" cancels it"
+          "text": "Delay chains — \"fly 80 + wait 5 + fly off\". \"stopchain\" cancels"
         },
         {
           "icon": "🏷️",
-          "text": "Aliases — make your own commands: \"alias gm = god + noclip\", then just type \"gm\". Supports $1 arguments, \"aliases\" lists them, \"unalias gm\" deletes"
+          "text": "Aliases — \"alias gm = god + noclip\", then just type \"gm\""
         },
         {
           "icon": "🔘",
-          "text": "Custom HUD buttons — \"hudbtn Fly_20 = fly 20 + wait 120 + fly off\" puts any command or chain on a round on-screen button (label before the = sign). Drag it, or resize and fade it in the HUD Layout Editor"
-        },
-        {
-          "icon": "❓",
-          "text": "Command guide — tap the ? button in the command bar for a full how-to with tap-to-try examples and the list of every command (loaded from GitHub only when you open it)"
+          "text": "HUD buttons — \"hudbtn Fly_20 = fly 20 + wait 120 + fly off\" puts it on screen"
         },
         {
           "icon": "🎛️",
-          "text": "HUD Layout Editor — drag, resize and fade every on-screen button, saved automatically (Settings → HUD Layout Editor, or type \"hud\")"
+          "text": "HUD Layout Editor — drag, resize and fade every on-screen button"
         },
         {
           "icon": "🔎",
-          "text": "Smarter Search — type several words at once (e.g. \"fly speed\") and every word is matched, in any order"
-        },
-        {
-          "icon": "✍️",
-          "text": "Typo tolerant — \"telport\", \"noclpi\" or \"gravty\" still find the right feature. Short forms like \"spd\" and \"autojump\" work too"
-        },
-        {
-          "icon": "🏆",
-          "text": "Ranked results — the best match is always on top, names first, then keywords and descriptions"
-        },
-        {
-          "icon": "🏷️",
-          "text": "Extra keywords — search by what a feature does: \"wallhack\", \"lag\", \"aimbot\", \"bhop\", \"protect\" and more"
-        },
-        {
-          "icon": "📂",
-          "text": "Tab filters — start with a slash to search inside one tab: \"/esp\" lists ESP, \"/move fly\", \"/pvp kill\", \"/opt shadow\". Type \"/\" alone to see all tabs"
+          "text": "Smarter Search — multi-word, typo tolerant, ranked, \"/esp\" tab filters"
         },
         {
           "icon": "♻️",
-          "text": "Auto Re-run — Phantom now re-runs by itself after Server Hop or Rejoin. Always on, no setup needed."
+          "text": "Auto Re-run — Phantom re-runs itself after Server Hop / Rejoin"
         },
         {
           "icon": "🤖",
-          "text": "Phantom AI — Much faster replies. Answers used to take a long time to arrive, now they come back quickly"
+          "text": "Phantom AI — much faster replies"
         },
         {
           "icon": "🏎️",
-          "text": "Vehicle Speed Modifier fixed — no more out-of-control speed. Smooth acceleration, steering and braking keep working, and it now works on trains"
+          "text": "Vehicle Speed fixed — smooth control, works on trains"
         },
         {
           "icon": "🧗",
-          "text": "Fast Ladder fixed — you now really climb faster instead of just a sped-up animation. Ladder Speed slider is the real climb speed"
+          "text": "Fast Ladder fixed — you now really climb faster"
         }
       ]
     },
