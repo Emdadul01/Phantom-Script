@@ -30,7 +30,7 @@
         },
         {
           "title": "Run it from the Roblox chat",
-          "text": "Type the command in the normal chat with / or ; in front. It runs for you and everyone still sees the message. Only YOUR messages count, nobody else can run commands on you by typing them. Normal chat and Roblox's own commands (/e, /w ...) are never touched. Turn it off in Settings → Chat Commands.",
+          "text": "Type the command in the normal chat with / or ; in front. It runs for you and everyone still sees the message. Only YOUR messages count, nobody else can run commands on you by typing them. Normal chat and Roblox's own commands (/e, /w ...) are never touched. Turn it off in Settings → Chat Commands. While you type, matching commands pop up under the chat box (e.g. /flysp shows /flyspeed). Tap one to fill it in.",
           "ex": [
             "/fly 5",
             ";noclip",

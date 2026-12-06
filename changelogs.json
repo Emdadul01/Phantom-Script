@@ -13,7 +13,11 @@
         },
         {
           "icon": "💬",
-          "text": "Chat Commands — type /fly 5 in chat: it runs for you, only your messages count"
+          "text": "Chat Commands — type /fly 5 in chat, matching commands pop up as you type"
+        },
+        {
+          "icon": "🧲",
+          "text": "Snap-back — HUD buttons dragged off screen slide back in when you let go"
         },
         {
           "icon": "📜",
