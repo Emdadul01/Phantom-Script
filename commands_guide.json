@@ -17,7 +17,12 @@
         },
         {
           "title": "How to open it",
-          "text": "Settings → Open Command Bar.\nOr switch on Settings → Show Command Button to get a round >_ button on your screen (it is off by default). Tap that button to open and close the bar. You can drag it anywhere."
+          "text": "Settings → Open Command Bar.\nOr switch on Settings → Show Command Button to get a round >_ button on your screen (it is off by default). Tap that button to open and close the bar. You can drag it anywhere.\nOn PC: press ; (semicolon) to open the bar. Change the key with 'hotkey F2', turn it off with 'hotkey off', bring it back with 'hotkey reset'.",
+          "ex": [
+            "hotkey",
+            "hotkey F2",
+            "hotkey off"
+          ]
         },
         {
           "title": "How to run a command",

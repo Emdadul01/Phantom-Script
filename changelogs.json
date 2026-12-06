@@ -9,7 +9,7 @@
       "changes": [
         {
           "icon": "⌨️",
-          "text": "Command Bar — type any command: \"fly 80\", \"tp john\", \"noclip\", \"unfly\", \"esp\". Works with /, ; or no prefix. Open it from Settings → Open Command Bar, or switch on the round >_ button in Settings → Show Command Button (off by default)"
+          "text": "Command Bar — type any command: \"fly 80\", \"tp john\", \"noclip\", \"unfly\", \"esp\". Works with /, ; or no prefix. Open it from Settings → Open Command Bar, or switch on the round >_ button in Settings → Show Command Button (off by default). On PC just press ; (change it with \"hotkey F2\")"
         },
         {
           "icon": "📜",
