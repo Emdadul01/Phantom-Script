@@ -346,10 +346,10 @@
       "title": "Handy tools",
       "tips": [
         {
-          "text": "alloff (or panic) switches every active feature off at once. active lists what is ON right now. !! (or again) repeats your last command. cmds opens this bar.",
+          "text": "alloff (or panic) switches every active feature off at once. undo brings back exactly what it turned off, with the slider values. active lists what is ON right now. !! (or again) repeats your last command. cmds opens this bar.",
           "ex": [
             "alloff",
-            "panic",
+            "undo",
             "active",
             "!!"
           ]
@@ -359,6 +359,31 @@
           "ex": [
             "showcmdbutton"
           ]
+        },
+        {
+          "text": "tutorial replays the quick tour of the main features. It opens by itself the first time you run the script.",
+          "ex": [
+            "tutorial"
+          ]
+        }
+      ]
+    },
+    {
+      "icon": "📍",
+      "title": "Saved positions (bookmarks)",
+      "tips": [
+        {
+          "text": "savepos <name> saves the spot you stand on (the same name again updates it). tppos <name> teleports back, tweenpos <name> flies there smoothly, walkpos <name> walks there, delpos <name> removes it. positions lists them. Typing the start of a name is enough. Spots are remembered for each game.",
+          "ex": [
+            "savepos home",
+            "tppos home",
+            "tweenpos ho",
+            "positions",
+            "delpos home"
+          ]
+        },
+        {
+          "text": "In the Roblox chat, your saved names pop up under the box as soon as you type tppos (or tweenpos / walkpos / delpos) and a space. Tap one to fill it in."
         }
       ]
     },
