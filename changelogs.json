@@ -20,10 +20,6 @@
           "text": "Snap-back — HUD buttons dragged off screen slide back in when you let go"
         },
         {
-          "icon": "↩️",
-          "text": "undo — brings back everything alloff turned off"
-        },
-        {
           "icon": "📍",
           "text": "Saved positions by name — savepos home, tppos home"
         },
