@@ -449,7 +449,7 @@
         },
         {
           "title": "🧰 UTILITY   (type  /utility  to list only this tab)",
-          "text": "Switch on/off:\nautoleave [number], antifling, antitp, antiragdoll, antistun, instantinteract, antivoid, nosit, magnet [number], autocollect, nopause\n\nNeed a number:\nautoleavehp <number>, magnetrange <number>\n\nPress once:\nbtools, deletetool, tptool, jerktool",
+          "text": "Switch on/off:\nautoleave [number], antifling, antitp, antiragdoll, antistun, instantinteract, antivoid, nosit, magnet [number], autocollect, nopause\n\nNeed a number:\nautoleavehp <number>, magnetrange <number>\n\nPress once:\nbtools, deletetool, tptool",
           "ex": [
             "/utility"
           ]
